@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rompecabezas colaborativo — 3x3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rompecabezas colaborativo — 3×3</h1>
+    <p class="subtitle">Cada grupo arma su imagen pero tendrá piezas de los otros. Elige tu grupo para empezar.</p>
+  </header>
+
+  <main class="container">
+    <div class="selector">
+      <button data-group="A" class="group-btn">Grupo 1 — Simpsons</button>
+      <button data-group="B" class="group-btn">Grupo 2 — Dragon Ball</button>
+      <button data-group="C" class="group-btn">Grupo 3 — Pecados</button>
+    </div>
+
+    <section id="game" class="hidden">
+      <div class="topbar">
+        <div id="currentGroup" class="currentGroup"></div>
+        <div class="controls">
+          <button id="btnReset">Reiniciar mezcla</button>
+          <button id="btnCheck">Comprobar</button>
+          <button id="btnBack">Volver</button>
+        </div>
+      </div>
+
+      <div class="boards">
+        <div class="board-wrapper">
+          <h3>Tu tablero</h3>
+          <div id="board" class="board"></div>
+        </div>
+        <div class="tray-wrapper">
+          <h3>Tus piezas</h3>
+          <div id="tray" class="tray"></div>
+        </div>
+        <div class="others">
+          <h3>Vista rápida (otros equipos)</h3>
+          <div class="mini-boards">
+            <div class="mini">
+              <h4>Equipo 1</h4>
+              <div id="miniA" class="mini-board"></div>
+            </div>
+            <div class="mini">
+              <h4>Equipo 2</h4>
+              <div id="miniB" class="mini-board"></div>
+            </div>
+            <div class="mini">
+              <h4>Equipo 3</h4>
+              <div id="miniC" class="mini-board"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="hint">Consejo: identifica qué piezas no son tuyas y negocia con otros para intercambiarlas.</p>
+    </section>
+
+    <section id="instructions">
+      <h2>Instrucciones rápidas</h2>
+      <ol>
+        <li>Coloca este sitio en Vercel (o abre localmente). Asegúrate de poner las imágenes en <code>/images/</code>.</li>
+        <li>Cada grupo hace clic en su botón (Grupo 1, 2 o 3).</li>
+        <li>Arrastra piezas desde la bandeja al tablero.</li>
+        <li>Para completar, cada pieza debe estar en su casilla correcta (la verificación valida posición e imagen).</li>
+      </ol>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
